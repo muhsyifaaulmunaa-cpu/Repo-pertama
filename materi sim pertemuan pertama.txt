@@ -1,0 +1,4 @@
+materi sim pertemuan pertama:
+- koneksi r ke sql
+- pengenalan rmarkdown
+- statistika
